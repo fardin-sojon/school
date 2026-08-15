@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg3)"/>
+  <g transform="translate(750, 160)" fill="#f59e0b" opacity="0.8">
+    <path d="M50 0 L65 30 L100 35 L75 60 L80 95 L50 80 L20 95 L25 60 L0 35 L35 30 Z" transform="scale(2)"/>
+  </g>
+  <text x="100" y="240" font-family="Arial, sans-serif" font-weight="900" font-size="52" fill="#ffffff">SPORTS &amp; CO-CURRICULAR</text>
+  <text x="100" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#818cf8">HOLISTIC STUDENT GROWTH</text>
+  <text x="100" y="370" font-family="Arial, sans-serif" font-size="22" fill="#e0e7ff">Nurturing Talent in Athletics, Debate &amp; Cultural Arts</text>
+  <rect x="100" y="120" width="220" height="40" rx="20" fill="#f59e0b"/>
+  <text x="210" y="146" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#0f172a" text-anchor="middle">STUDENT ACHIEVEMENTS</text>
+</svg>

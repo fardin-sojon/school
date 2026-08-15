@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Page - Ideal Model High School & College</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <!-- External JS -->
+    <script src="Script/script.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Header Section -->
+    <div class="bg-slate-900 text-white text-sm py-2 px-4 flex flex-col md:flex-row justify-between items-center">
+        <div class="space-x-4">
+            <span><i class="fa-solid fa-envelope text-amber-400"></i> info@idealmodel.edu.bd</span>
+            <span><i class="fa-solid fa-phone text-amber-400"></i> +880 1712-345678</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <span id="currentDateTime" class="font-mono text-xs bg-slate-800 px-3 py-1 rounded text-amber-300"></span>
+            <a href="login.html" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-3 py-1 rounded text-xs">Login</a>
+        </div>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav class="bg-emerald-900 text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-slate-900 font-bold text-xl">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span class="text-xl font-bold tracking-wide">IDEAL MODEL SCHOOL</span>
+            </a>
+            <div class="hidden lg:flex space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="teacher.html" class="nav-link">Teacher</a>
+                <a href="student.html" class="nav-link active">Student</a>
+                <a href="result.html" class="nav-link">Result</a>
+                <a href="academic.html" class="nav-link">Academic</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb Section -->
+    <div class="bg-slate-800 text-white py-4">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-xs breadcrumbs">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="text-amber-400">Student</li>
+                </ul>
+            </div>
+            <h1 class="text-2xl font-bold mt-1">Student Page</h1>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto px-4 py-8 space-y-10">
+
+        <!-- Best Result Students List Section -->
+        <section class="space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 border-b pb-2">Best Result Students List Section</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/student1.svg" alt="Tanvir Ahmed" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Tanvir Ahmed</h4>
+                    <p class="text-xs text-slate-500">Roll: 101 (Science)</p>
+                    <span class="badge badge-warning text-xs font-bold">GPA: 5.00</span>
+                </div>
+
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/student2.svg" alt="Sabrina Akter" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Sabrina Akter</h4>
+                    <p class="text-xs text-slate-500">Roll: 102 (Science)</p>
+                    <span class="badge badge-warning text-xs font-bold">GPA: 5.00</span>
+                </div>
+
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/student1.svg" alt="Samiul Karim" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Samiul Karim</h4>
+                    <p class="text-xs text-slate-500">Roll: 201 (Commerce)</p>
+                    <span class="badge badge-warning text-xs font-bold">GPA: 5.00</span>
+                </div>
+
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/student2.svg" alt="Fariha Rahman" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Fariha Rahman</h4>
+                    <p class="text-xs text-slate-500">Roll: 301 (Humanities)</p>
+                    <span class="badge badge-warning text-xs font-bold">GPA: 5.00</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student List Section (using daisyUI) -->
+        <section class="space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 border-b pb-2">Student List Section</h2>
+            <div class="overflow-x-auto bg-white rounded shadow border">
+                <table class="table w-full text-sm">
+                    <thead class="bg-emerald-900 text-white">
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Class</th>
+                            <th>Group</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-mono">ST-101</td>
+                            <td class="font-bold">Tanvir Ahmed</td>
+                            <td>Class X</td>
+                            <td>Science</td>
+                            <td><span class="badge badge-success text-white text-xs">Regular</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-mono">ST-102</td>
+                            <td class="font-bold">Sabrina Akter</td>
+                            <td>Class X</td>
+                            <td>Science</td>
+                            <td><span class="badge badge-success text-white text-xs">Regular</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-mono">ST-201</td>
+                            <td class="font-bold">Samiul Karim</td>
+                            <td>Class X</td>
+                            <td>Commerce</td>
+                            <td><span class="badge badge-success text-white text-xs">Regular</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-mono">ST-301</td>
+                            <td class="font-bold">Fariha Rahman</td>
+                            <td>Class X</td>
+                            <td>Humanities</td>
+                            <td><span class="badge badge-success text-white text-xs">Regular</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Student Feedback Section (using daisyUI Carousel) -->
+        <section class="space-y-4">
+            <h2 class="text-xl font-bold text-slate-900 border-b pb-2">Student Feedback Section</h2>
+            <div class="carousel w-full rounded bg-slate-900 text-white p-6">
+                <!-- Feedback Slide 1 -->
+                <div id="fb1" class="carousel-item relative w-full flex flex-col items-center text-center space-y-2 py-4">
+                    <img src="images/student1.svg" class="w-16 h-16 rounded-full border-2 border-amber-400" alt="Student" />
+                    <p class="text-slate-200 text-xs italic max-w-lg">
+                        "The science teachers and practical lab sessions at Ideal Model helped me achieve Golden GPA 5.00!"
+                    </p>
+                    <h4 class="font-bold text-amber-400 text-sm">Tanvir Ahmed (Class X)</h4>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center text-xs">
+        &copy; 2026 Ideal Model High School & College. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

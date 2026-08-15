@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Ideal Model High School & College</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Style/style.css">
+    <!-- External JS -->
+    <script src="Script/script.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Header Section -->
+    <div class="bg-slate-900 text-white text-sm py-2 px-4 flex flex-col md:flex-row justify-between items-center">
+        <div class="space-x-4">
+            <span><i class="fa-solid fa-envelope text-amber-400"></i> info@idealmodel.edu.bd</span>
+            <span><i class="fa-solid fa-phone text-amber-400"></i> +880 1712-345678</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <span id="currentDateTime" class="font-mono text-xs bg-slate-800 px-3 py-1 rounded text-amber-300"></span>
+            <a href="login.html" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-3 py-1 rounded text-xs">Login</a>
+        </div>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav class="bg-emerald-900 text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-slate-900 font-bold text-xl">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span class="text-xl font-bold tracking-wide">IDEAL MODEL SCHOOL</span>
+            </a>
+            <div class="hidden lg:flex space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="teacher.html" class="nav-link">Teacher</a>
+                <a href="student.html" class="nav-link">Student</a>
+                <a href="result.html" class="nav-link">Result</a>
+                <a href="academic.html" class="nav-link">Academic</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb Section -->
+    <div class="bg-slate-800 text-white py-4">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-xs breadcrumbs">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="text-amber-400">About</li>
+                </ul>
+            </div>
+            <h1 class="text-2xl font-bold mt-1">About Us</h1>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto px-4 py-8 space-y-10">
+
+        <!-- History Section -->
+        <section class="bg-white p-6 rounded shadow border space-y-3">
+            <h2 class="text-2xl font-bold text-slate-900">History Section</h2>
+            <div class="flex flex-col md:flex-row gap-6 items-center">
+                <img src="images/history.svg" alt="History" class="w-full md:w-1/2 h-56 object-cover rounded zoom-img" onclick="zoomImage(this)" />
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Ideal Model High School & College was founded in 1995. From a small institution with 100 students, it has developed into a renowned seat of learning with modern computer labs, science facilities, and experienced teachers.
+                </p>
+            </div>
+        </section>
+
+        <!-- Headmaster Speech Section -->
+        <section class="bg-emerald-950 text-white p-6 rounded shadow flex flex-col md:flex-row gap-6 items-center">
+            <img src="images/headmaster.svg" alt="Headmaster" class="w-32 h-32 rounded-full object-cover border-2 border-amber-400 zoom-img" onclick="zoomImage(this)" />
+            <div class="space-y-2">
+                <h2 class="text-xl font-bold text-amber-400">Headmaster Speech Section</h2>
+                <p class="text-sm italic text-slate-200">
+                    "Our aim is to empower students with knowledge, moral values, and discipline so they can become responsible citizens of Bangladesh."
+                </p>
+                <h4 class="font-bold text-sm text-white">Dr. M. A. Salam (Headmaster)</h4>
+            </div>
+        </section>
+
+        <!-- Mission & Vision Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded shadow border space-y-2">
+                <h3 class="text-xl font-bold text-emerald-800">Our Mission</h3>
+                <p class="text-sm text-slate-600">To provide high quality education, technical skills, and moral values to every student.</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow border space-y-2">
+                <h3 class="text-xl font-bold text-amber-600">Our Vision</h3>
+                <p class="text-sm text-slate-600">To be a leading model educational institute in the country promoting academic excellence.</p>
+            </div>
+        </section>
+
+        <!-- Administrative Staff Section -->
+        <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900">Administrative Staff Section</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/teacher1.svg" alt="Vice Principal" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Anwar Hossain</h4>
+                    <p class="text-xs text-slate-500">Vice Principal</p>
+                </div>
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/teacher2.svg" alt="Coordinator" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Taskina Begum</h4>
+                    <p class="text-xs text-slate-500">Academic Coordinator</p>
+                </div>
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/teacher3.svg" alt="IT Head" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Rafiqul Islam</h4>
+                    <p class="text-xs text-slate-500">Head of IT</p>
+                </div>
+                <div class="bg-white p-4 rounded shadow border text-center space-y-2">
+                    <img src="images/headmaster.svg" alt="Librarian" class="w-20 h-20 mx-auto rounded-full object-cover zoom-img" onclick="zoomImage(this)" />
+                    <h4 class="font-bold text-sm">Farhana Sultana</h4>
+                    <p class="text-xs text-slate-500">Librarian</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center text-xs">
+        &copy; 2026 Ideal Model High School & College. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

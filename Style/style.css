@@ -1,0 +1,32 @@
+/* Custom Stylesheet for School Website (Student Exam Style) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* Navigation Mouse Hover Effect */
+.nav-link {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #f59e0b !important;
+    border-bottom: 2px solid #f59e0b;
+}
+
+/* Image Zoom Effect (CSS Hover) */
+.zoom-img {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.zoom-img:hover {
+    transform: scale(1.05);
+}
